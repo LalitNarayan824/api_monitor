@@ -1,0 +1,4 @@
+# 16-06-2026
+
+docker-compose-init : today we inited the server part of the app , and created the docker compose to create all the req services and checked if all them are running fine
+
