@@ -12,3 +12,5 @@ global level config done,
 
 db connectors done
 
+git config user.email "1185046237+LalitNarayan824@users.noreply.github.com"
+git config user.name "LalitNarayan824"
