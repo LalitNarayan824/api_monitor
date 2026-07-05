@@ -2,3 +2,15 @@
 
 docker-compose-init : today we inited the server part of the app , and created the docker compose to create all the req services and checked if all them are running fine
 
+
+# 28-06-2026
+
+im sorry to myself , 
+global level config done,
+
+# 05-07-26
+
+db connectors done
+
+git config user.email "1185046237+LalitNarayan824@users.noreply.github.com"
+git config user.name "LalitNarayan824"
